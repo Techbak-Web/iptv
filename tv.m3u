@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://iptv-epg.org/files/epg-br.xml" x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://iptv-epg.org/files/epg-br.xml"
+#EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://iptv-epg.org/files/epg-br.xml" x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://iptv-epg.org/files/epg-br.xml,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz"
 
 ##############################################################################################################
 #-----------------------------------------------------ANIMES-------------------------------------------------#
@@ -499,7 +499,7 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="5f12111c9e6c2c00078ef3bb" group-title="FILMES" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" , CINE TERROR BR
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 
-#EXTINF:-1 group-title="FILMES" tvg-logo="https://televisao.tv/images/cindie-tv.webp" , CINDIE TV
+#EXTINF:-1 tvg-id="plex.tv.Cindie.TV.plex" group-title="FILMES" tvg-logo="https://televisao.tv/images/cindie-tv.webp" , CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3946-800x450-FFFFFF.jpg" , CINE CATASTROFE
@@ -511,7 +511,7 @@ https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://d3e3bui7xn67l.cloudfront.net/cms_media/media/live/channel/929865cc-c7e1-45be-812d-08fea8af7915-1785939024.598369.256x256.jpg" , COMEDY CLUB
 https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8?
 
-#EXTINF:-1 group-title="FILMES" tvg-logo="https://prod-s.cdn-cf.philo.com/storage/images/channel_logos/TVOne-C-J-White.svg?auto=webp&auto=webp&format=png&trimmed=false&ver=1&ver=1&width=200" , CRIME & JUSTICE
+#EXTINF:-1 tvg-id="plex.tv.Crime.&.Justice.plex" group-title="FILMES" tvg-logo="https://prod-s.cdn-cf.philo.com/storage/images/channel_logos/TVOne-C-J-White.svg?auto=webp&auto=webp&format=png&trimmed=false&ver=1&ver=1&width=200" , CRIME & JUSTICE
 https://linear-474.frequency.stream/dist/glewedtv/474/hls/master/playlist_1920x1080.m3u8
 
 #EXTINF:-1 tvg-id="63eb9c5351f5d000085e8d7e" group-title="FILMES" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" , CSI: MIAMI BR
@@ -574,7 +574,7 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2112f7942be7a7bf3f4b41e082cee2b8.webp" , MOVIESPHERE BRASIL
 https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
 
-#EXTINF:-1 group-title="FILMES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1VnIjpsZoS_Ydo2DWQv45ivu9H6hE-5Lf_vIV7puN_w&s=10" , MY TIME MOMVIE NETWORK
+#EXTINF:-1 tvg-id="plex.tv.MyTime.Movie.Network.plex" group-title="FILMES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1VnIjpsZoS_Ydo2DWQv45ivu9H6hE-5Lf_vIV7puN_w&s=10" , MY TIME MOMVIE NETWORK
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="63eb9fdda995710008991c54" group-title="FILMES" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" , NCIS
@@ -725,7 +725,7 @@ https://mbit1.worldcast.tv:9443/dancetelevisionseven/stream_0.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnmOqRk0ZI98kH9cn_uBUbMJCuzMBB8dFovTft4HRIf_G_ff3XNVDeIzz6&s=10" , HAPPY RADIO TV UCRÂNIA
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/Hitradio_%C3%963.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , HITRADIO O3
+#EXTINF:-1 tvg-id="Hitradio.OE3.be" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/Hitradio_%C3%963.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , HITRADIO O3
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://play-lh.googleusercontent.com/fB_s2FQG9YxEFmsUFvWZRQdDCbStO6aTFXUgGk9JQYtpNoX0ANXluKv-EJlnc4buY7qiksusJGEMNjgQeKgNIg" , IMPACT TV 2
@@ -816,16 +816,16 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 # https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm7Rc8Ij_fQrZeGfRH0mnHLaSIk2nEg1_h0pTpy5Ztjw&s=10" , TRACE BRASIL
+#EXTINF:-1 tvg-id="plex.tv.TRACE.Brazuca.plex" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm7Rc8Ij_fQrZeGfRH0mnHLaSIk2nEg1_h0pTpy5Ztjw&s=10" , TRACE BRASIL
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/ts-us-e2-n1/playlist/amg01131-tracetv-tracebrazuca-xiaomi/cb543e1e7b6c64889ed43d63d4ef49a0f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7357db80148b61299bce8c37683f03409a5e5afba358b1ebb25c41d968a2e34e55c67e42ef9f43c8821da6d1860fcd5e8523a4469b90a28ada43848ef30893768abeb4eb4307fba24bd1af7fa4db806035ee0942242d74966d17632c46eb744c49ecf78b9e68fa01c78a24fb007ddb52d0270c57fbf3998a621afaf60dc2ff86fee7ca387ec16dd1c4ad8fe93c30bc29c8a3e6e2437d8cfa1b428aa807d70f242299f1c715cb965bc6f66bb2bd671937d78205b5a9f2d2bffedd11dc12c3c9a2cc66025635504bc67cb28a61de1ed87a83c7076e091e13e3c90384cef276044f63cac052dd181ef9fc8e80d401728a431348e76ddc145439997a3c32b563a9da0f6d8f27188c7a68a80f7bd3148ecd469f90d2eb0234a2cd8713af1d889b3e92a752e73d461a68d5d52350424078aa9e45052276ce40a49e8ad67e0704e3e0debca7773d1432035d1c8181b623c86ea19c95b97735014bd151aa1fd8056f1f17c72a1b7c8b/133/1920x1080_4143876/index.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/DFBocPu.png" , TRACE BRAZUCA HD
+#EXTINF:-1 tvg-id="plex.tv.TRACE.Brazuca.plex" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/DFBocPu.png" , TRACE BRAZUCA HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/TRACE_Latina_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , TRACE LATINA
+#EXTINF:-1 tvg-id="plex.tv.TRACE.Latina.plex" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/TRACE_Latina_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , TRACE LATINA
 https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5c/Trace_Urban_logo_2010.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , TRACE URBAN
+#EXTINF:-1 tvg-id="plex.tv.TRACE.Urban.plex" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5c/Trace_Urban_logo_2010.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , TRACE URBAN
 https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://cdn-profiles.tunein.com/s301079/images/logog.png?t=155672" , V2BEAT TV
