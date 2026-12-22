@@ -21,6 +21,11 @@ FONTES = [
     "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz",
     "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
+    "https://www.open-epg.com/files/brazil.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+    "https://i.mjh.nz/PlutoTV/all.xml.gz",
 ]
 SAIDA = "epg.xml.gz"
 

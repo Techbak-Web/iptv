@@ -54,7 +54,7 @@ https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="Rede.Brasil.HD.br" group-title="CANAIS ABERTOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , REDE BRASIL
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 
-#EXTINF:-1 group-title="CANAIS ABERTOS" tvg-logo="https://i.imgur.com/MtQWAHv.png" , REDE MINAS
+#EXTINF:-1 tvg-id="RedeMinas.br" group-title="CANAIS ABERTOS" tvg-logo="https://i.imgur.com/MtQWAHv.png" , REDE MINAS
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Rede.TV.br" group-title="CANAIS ABERTOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , REDE TV 2
@@ -78,7 +78,7 @@ https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TV.Cultura.br" group-title="CANAIS ABERTOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" , TV CULTURA
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
-#EXTINF:-1 group-title="CANAIS ABERTOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" , TVE RS
+#EXTINF:-1 tvg-id="TVEducativaDePortoAlegre.br" group-title="CANAIS ABERTOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" , TVE RS
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 
 
@@ -93,7 +93,7 @@ https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/KgetM8j.png" , ADESSO TV
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/7rjCS5i.png" , AMAZON SAT
+#EXTINF:-1 tvg-id="AmazonSat.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/7rjCS5i.png" , AMAZON SAT
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://televisao.tv/images/tv-aracati.webp" , ARACATI TV
@@ -108,7 +108,7 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="5ff768b6a4c8b80008498610" group-title="BRASILEIROS" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png" , BET PLUTO TV BR
 https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/7SE4CkE.png" , CANAL FDR
+#EXTINF:-1 tvg-id="CanalFDR.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/7SE4CkE.png" , CANAL FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/0cq0BPp.png" , CANAL SETE
@@ -162,7 +162,7 @@ https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 #EXTINF:-1 tvg-id="LIKE" group-title="BRASILEIROS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsK8YvSnQwCPuvpNktFRyKnm2L67OP3D1vnIzj_kfZSjtth0BMo3N-2fU&s=10" , L!KE
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://cdn.gazetaweb.com/original_images/201609201408_381372ce4e.jpg?xid=1049834" , MAR TV ALAGOAS
+#EXTINF:-1 tvg-id="TVMarAlagoas.br" group-title="BRASILEIROS" tvg-logo="https://cdn.gazetaweb.com/original_images/201609201408_381372ce4e.jpg?xid=1049834" , MAR TV ALAGOAS
 https://virtues.live:1936/tvmar/tvmar/chunklist_w785449401.m3u8
 
 #EXTINF:-1 tvg-id="6077045b6031bd00078de127" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/lOuySbz.png" , MASTERCHEF
@@ -261,13 +261,13 @@ https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
 #EXTINF:-1 tvg-id="Rede.Brasil.HD.br" group-title="BRASILEIROS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" , REDE BRASIL
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/KVdTi0M.png" , REDE MEIO NORTE
+#EXTINF:-1 tvg-id="MeioNorte.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/KVdTi0M.png" , REDE MEIO NORTE
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVrRNQNcwIDpBr_IQ8nCwSY3iFKAh2szeOBManwX-ya4Ch7Y3H9UJar2R&s=10" , REDE MULTTV
 https://stmv7.samcast.com.br/redemulttv/redemulttv/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/ZFN1R4B.png" , REDE NGT
+#EXTINF:-1 tvg-id="RedeNGT.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/ZFN1R4B.png" , REDE NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/kh3LGAP.png" , REDE SPTV
@@ -279,7 +279,7 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVahGm9hVjsrIVwdPEbQ6ToxJesogB4c91o2uCNvP42rjSRIWNGIDaJrf5&s=10" , REVIVA TV
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/mHxQyB2.png" , SIC TV
+#EXTINF:-1 tvg-id="SICTV.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/mHxQyB2.png" , SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 
 #EXTINF:-1 tvg-id="6298bd10d88ef000073f16b7" group-title="BRASILEIROS" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png" , SMITHSONIAN CHANNEL PLUTO TV
@@ -297,7 +297,7 @@ https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://d3e3bui7xn67l.cloudfront.net/cms_media/media/live/channel/ba16b466-57f2-4ed7-b27e-a6be05aed00c-1785938997.376203.256x256.jpg" , TUBACAST
 https://tv.rbti.tv.br/rbti4/index.m3u8?
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/rsfnv4Z.png" , TV ALDEIA
+#EXTINF:-1 tvg-id="TVAldeia.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/rsfnv4Z.png" , TV ALDEIA
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/eqmOhtP.png" , TV ALIANCA CATARINENSE
@@ -306,16 +306,16 @@ https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/wM9xXhc.png" , TV ALTERNATIVA
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/3395A2h.png" , TV ARAPUAN
+#EXTINF:-1 tvg-id="TVArapuan.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/3395A2h.png" , TV ARAPUAN
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/naVyW1Z.png" , TV CARAVELAS
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/e67h04h.png" , TV CIDADE VERDE CUIABA
+#EXTINF:-1 tvg-id="TVCidadeVerde.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/e67h04h.png" , TV CIDADE VERDE CUIABA
 https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 
-#EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/CpXjcyE.png" , TV CLUBE
+#EXTINF:-1 tvg-id="TVClube.br" group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/CpXjcyE.png" , TV CLUBE
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 
 #EXTINF:-1 group-title="BRASILEIROS" tvg-logo="https://i.imgur.com/uxefHY3.png" , TV COMUNITARIA
@@ -413,10 +413,10 @@ https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 #EXTINF:-1 group-title="DESENHOS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Nicktoons_2023_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , NICKTOONS
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
-#EXTINF:-1 group-title="DESENHOS" tvg-logo="https://w1.pngwing.com/pngs/702/13/png-transparent-nickelodeon-logo-wikipedia-logo-nickelodeon-movies-speechlanguage-pathology-nickelodeon-splat-orange-text-line-thumbnail.png" , NICKONLINE BOB ESPONJA 24H
+#EXTINF:-1 tvg-id="5f1aca0b4e448e00075e7c5e" group-title="DESENHOS" tvg-logo="https://w1.pngwing.com/pngs/702/13/png-transparent-nickelodeon-logo-wikipedia-logo-nickelodeon-movies-speechlanguage-pathology-nickelodeon-splat-orange-text-line-thumbnail.png" , NICKONLINE BOB ESPONJA 24H
 https://bob.x1colegal.com/hls/stream.m3u8
 
-#EXTINF:-1 group-title="DESENHOS" tvg-logo="https://e7.pngegg.com/pngimages/783/669/png-clipart-spongebob-squarepants-logo-brand-product-font-spongebob-characters-text-label.png" , NICKONLINE BOB ESPONJA 24H HD
+#EXTINF:-1 tvg-id="5f1aca0b4e448e00075e7c5e" group-title="DESENHOS" tvg-logo="https://e7.pngegg.com/pngimages/783/669/png-clipart-spongebob-squarepants-logo-brand-product-font-spongebob-characters-text-label.png" , NICKONLINE BOB ESPONJA 24H HD
 https://x1colegal.com/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="5f5c216df68f920007888315" group-title="DESENHOS" tvg-logo="https://i.imgur.com/qoVxc13.png" , O REINO INFANTIL
@@ -473,7 +473,7 @@ https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u
 #EXTINF:-1 group-title="ESPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Liga1max.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" , LIGA 1 MAX FUTBOL
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
 
-#EXTINF:-1 group-title="ESPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRariU5kPCr2mvlm-NgANdthF1cx7GRAcihUT8gcyEv9NW_Yac-aLWfEvdE&s=10" , MUTV CLASSIC FUTBOL
+#EXTINF:-1 tvg-id="MUTV.HD.uk" group-title="ESPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRariU5kPCr2mvlm-NgANdthF1cx7GRAcihUT8gcyEv9NW_Yac-aLWfEvdE&s=10" , MUTV CLASSIC FUTBOL
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
 #EXTINF:-1 tvg-id="5f32d2db0af67400077f29c4" group-title="ESPORTES" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" , PLUTO TV ESPORTES
@@ -704,6 +704,9 @@ https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8?
 ##############################################################################################################
 
 
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/y4kNV3Q.png" , 70-80 TV
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://agitomax.com.br/wp-content/uploads/2026/08/AGITOMAX-ROXO-E-ROSE.png" , AGITO MAX
 https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
 
@@ -713,11 +716,17 @@ https://stmv8.samcast.com.br/arenajs/arenajs/playlist.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDCTE97THEie-Q6kC3hqG6HMlGe3VjYbibHDVKUffq77eD5Qwy2kEZOOg&s=10" , DANCE HITS 80 RÚSSIA
 http://dancehits80.denvs.ru:8080/index.m3u8
 
+#EXTINF:-1 tvg-id="DanceTelevision.nl" group-title="MÚSICAS" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" , DANCE TELEVISION
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://cdn-profiles.tunein.com/s20295/images/logoq.png" , DASDING 90.8 ALEMANHA
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-720p-3328.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://televisao.tv/images/dbm-tv.webp" , DBM TV
 https://edge14.vedge.infomaniak.com/livecast/ik:dbmtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Deluxe.Dance.by.Kontor.be" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/Qu7t15Y.png" , DELUXE DANCE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://edm-tv.com/wp-content/uploads/2017/03/EDMTV.png" , EDM MAINSTAGE ESTÔNIA
 https://mbit1.worldcast.tv:9443/dancetelevisionseven/stream_0.m3u8
@@ -756,8 +765,14 @@ https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
 #EXTINF:-1 tvg-id="Musictop.ar" group-title="MÚSICAS" tvg-logo="https://televisao.tv/images/music-top.webp" , MUSICA TOP
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 
+#EXTINF:-1 tvg-id="NL:.That`s.90s00s.be" group-title="MÚSICAS" tvg-logo="https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG.png" , NOW 90S00S
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbuMrqgUz9NDM_bqEpveOXvNKlOCyfz4-dFUdXNIWMg&s=10" , NRJ HITS BÉLGICA
 https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/ZM4PSyq.png" , NUMBER 1 DANCE
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQcbQ366puqhKRNV2aayzZq7IopRyBqmP8LpikUwCBsVE5a_5yYjpnNA&s=10" , OXYGEN MUSIC TV RÚSSIA
 https://oxygenmusic.hu:2443/hls/oxygenmusic_2200.m3u8
@@ -784,6 +799,9 @@ https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCr0PnzB1aGFbAT6UulVZril75-lf_A5ElsIiqAM_Tzw&s=10" , RETROMUSICA TV CHILE
 https://vdochile.com:3864/stream/play.m3u8
 
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://hostux.pics/images/2026/09/11/17_radio_ritmo_80_tv695eff878745049b.png" , RITMO 80 TV
+https://tvd-rit80.fluid.stream/Ritmo80TV/livestream/playlist.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/RTL_102.5_%28logo%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , RTL 102.5 CALIENTE ITÁLIA
 https://streamcdnc1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/chunklist_b2492000.m3u8
 
@@ -795,6 +813,15 @@ https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://www.pngfind.com/pngs/m/370-3705291_stingray-retro-logo-stingray-music-hd-png-download.png" , STINGRAY EVERYTHING 80S
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="Stingray.Flashback.’70s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/jf5C9QF.png" , STINGRAY FLASHBACK 70S
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="Stingray.Nothin’.but.’90s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/Tq3I0po.png" , STINGRAY NOTHIN' BUT 90S
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="Stingray.Remember.the.’80s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/duwc8E8.png" , STINGRAY REMEMBER THE 80S
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
 
 #EXTINF:-1 tvg-id="UK:.That`s.80s.be" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvru0xQHLqmb-BUy4cHsHcicaGLEsGTTknTUHtoXwmOdzk_3qM" , THAT´S 80S UK
 https://lightning-now80s-rakuten.amagi.tv/playlist720p.m3u8
@@ -837,7 +864,7 @@ https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GB720.m3u8
 #EXTINF:-1 tvg-id="GBBC2100002HP" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGFh66qY58Cv8rcObRWIm4DiBD3nm4YjVkNOd4AOJgZF48EEc9XTUpP5Ws&s=10" , VEVO 90S & 00s
 https://d1cj21il6keqa2.cloudfront.net/playlist960x540p.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/33/1/vh1-love-hiphop-logo-png_seeklogo-330263.png" , VH1 LOVE & HIP HOP USA
+#EXTINF:-1 tvg-id="5d51ddf0369acdb278dfb05e" group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/33/1/vh1-love-hiphop-logo-png_seeklogo-330263.png" , VH1 LOVE & HIP HOP USA
 https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/20/1/mixtv-logo-png_seeklogo-201803.png" , VIDEO MIX TV
@@ -908,11 +935,20 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://101.ru/design/images/new/logo.svg" , 101 CLASSICS RÚSSIA
 https://srv01.gpmradio.ru/stream/pro/aac/64/283
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://i.ibb.co/5x1yHdR0/LOGO2025.png" , 80 HITS BRASIL
+https://stm5.painelcast.com:7662/stream
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjnEndFf735UN-88qItFFfwUvFM2wLo6agrRBLz6zAg&s=10" , 8080S LOVE ALEMANHA
 https://regiocast.streamabc.net/regc-80s80slove9615256-mp3-192-7318866
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://i.iheart.com/v3/re/new_assets/5c769b2fe7770a23546c3d7f" , 90S DANCE MÉXICO
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://atardefm.com.br/themes/default/assets/img/header/atarde-fm.svg" , A TARDE FM 103.9 SALVADOR
 https://stm35.srvstm.com:7920/;
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio151308_1593879965.jpg" , ADORO FLASHBACK
+https://server01.ouvir.radio.br:8018/stream?1771866095421
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4IYjaeV2q9-_O0vfphiTVxc_MrhLOe80ezEokZIwi-z_3Ky7AgtpqKqyP&s=10" , CHÉRIE FM CLASSICS FRANÇA
 https://streaming.nrjaudio.fm/ouj389nxeb5p?origine=radiogarden&aw_0_1st.station=CHERIE-Classics
@@ -926,14 +962,26 @@ https://8157.brasilstream.com.br/stream
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/xl/radio24731_1782420436.jpg" , COMFORT CLUB SÃO PAULO
 https://server.dacsolution.com.br/shoutcast2/listen.mp3
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://cdn-radiotime-logos.tunein.com/s129888d.png" , DANCEFLOOR 90S ITÁLIA
+http://streaming.radiodancefloor.it:443/
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="" , DFM DISC 90 RÚSSIA
+https://dfm-disc90.hostingradio.ru/disc9096.aacp
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.difusora24h.com/images/difusora-96-9.png" , DIFUSORA FM 96.9 MANAUS
 https://8016.brasilstream.com.br/stream
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://eurodance90.fr/favicon.ico" , EURODANCE 90 FRANÇA
+https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/130b3ff2-8182-45bf-b0f9-357874f3458b_1704286886.webp.90?type=medium&blocking=false&labels=1%3A1" , FLUXMUSIC ALEMANHA
 https://streams.fluxfm.de/80er/mp3-320/streams.fluxfm.de/
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://assets.heart.co.uk/2023/39/listen-to-heart-80s-1695809957-editorial-mid-form-0.png" , HEART 80S UK
 https://media-ssl.musicradio.com/Heart80s
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg" , JB FM 99.9
+https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://cdn.radoxo.com/images/brazil/radio-web-jovem-brasil.webp?v=1790409602" , JOVEM BRASIL FM SALVADOR
 https://ssl.xcast.com.br:8468/stream/;
@@ -971,8 +1019,17 @@ https://streaming.nrjaudio.fm/ouj3qxnxeb5p?origine=radiogarden&aw_0_1st.station=
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/289/nostalgie-generation-80.3917e040.jpg" , NOSTALGIE MIX 80 FRANÇA
 https://streaming.nrjaudio.fm/ouagk2w2dqao?origine=radiogarden&aw_0_1st.station=NOSTALGIE-MIX-80
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://pistadasantigas.com.br/public/30971-2026-04-07.png" , PISTA DAS ANTIGAS
+https://stm1.painelvox.xyz:7092/;
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://positividade.fm/wp-content/uploads/2022/04/positividade-fm.png" , POSITIVIDADE FM 104.5 RIO DE JANEIRO
 https://24273.live.streamtheworld.com/POSITIVIDADE_FM_ADP.aac
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="" , RÁDIO FLASHBACK FM
+http://hd.matutos.com.br:8008/;stream.mp3
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio8_1626274312.png" , SAUDADE FM 99.7
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://totally80sradio.co.uk/wp-content/uploads/2020/06/T80sR-Logo-Transparent-770x511.png" , TOTALLY 80S UK
 https://listen.streamaudio.co/proxy/totally80s/.mp3
@@ -989,7 +1046,7 @@ https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
 #EXTINF:-1 group-title="RELIGIOSO" tvg-logo="https://i.imgur.com/qKLEGU7.png" , ANGEL TV PORTUGUESE
 https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
 
-#EXTINF:-1 group-title="RELIGIOSO" tvg-logo="https://i.imgur.com/ZqhizdP.png" , BOAS NOVAS
+#EXTINF:-1 tvg-id="RedeBoasNovas.br" group-title="RELIGIOSO" tvg-logo="https://i.imgur.com/ZqhizdP.png" , BOAS NOVAS
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 
 #EXTINF:-1 group-title="RELIGIOSO" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_775_1790984936.png" , DESPERTAR TV
