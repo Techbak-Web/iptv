@@ -1,0 +1,40 @@
+name: Atualizar EPG
+
+on:
+  schedule:
+    - cron: "17 7 * * *"   # todo dia às 07:17 UTC (04:17 em Brasília)
+  push:
+    branches: [main]
+    paths: ["tv.m3u", "gerar_epg.py", ".github/workflows/epg.yml"]
+  workflow_dispatch:        # permite rodar manualmente pelo site
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar o guia
+        run: python3 gerar_epg.py
+
+      # O guia vai para a branch "epg", que guarda só a versão atual.
+      # Assim o histórico não cresce e a main não recebe commits automáticos.
+      - name: Publicar na branch epg
+        run: |
+          mkdir publicar
+          cp epg.xml.gz publicar/
+          cd publicar
+          git init -q -b epg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml.gz
+          git commit -q -m "Atualiza EPG"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" epg
