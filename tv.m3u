@@ -826,7 +826,7 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83da
 #EXTINF:-1 tvg-id="UK:.That`s.80s.be" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvru0xQHLqmb-BUy4cHsHcicaGLEsGTTknTUHtoXwmOdzk_3qM" , THAT´S 80S UK
 https://lightning-now80s-rakuten.amagi.tv/playlist720p.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://www.40mediagroup.com/images/channels/totalmusic-dance.png" , TOTAL MUSIC DANCE
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://static.elektamedia.com/ch/tmc_dance.png" , TOTAL MUSIC DANCE
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGjrX2ckB7FXGSRL6n5BWEuRFxgeVFaH9ZKea4ObdJklWMTVGrVt7gHbUA&s=10" , TOTAL MUSIC LIVE
@@ -836,7 +836,7 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i1.sndcdn.com/avatars-85IcqWXW1bCJ27zb-nLJ5vQ-t1080x1080.jpg" , TOTAL MUSIC LIVE HD
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://www.40mediagroup.com/images/channels/totalmusic-80s.png" , TOTAL MUSIC 80S
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" , TOTAL MUSIC 80S
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxbADOdF9AoDSLA2RG6cXcEh7xFkQOcsHcAIu-_6ZQlVROCBuL-hiz_tU&s=10" , TOTAL MUSIC 2000
