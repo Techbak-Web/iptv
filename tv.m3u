@@ -719,6 +719,18 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="DanceTelevision.nl" group-title="MÚSICAS" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" , DANCE TELEVISION
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="MÚSICAS",DANCETV ALGORHYTHM
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+
+#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="MÚSICAS",DANCETV DEEP HOUSE DISTRICT
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+
+#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="MÚSICAS",DANCETV HOUSE FLOOR
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+
+#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="MÚSICAS",DANCETV TECHNO WAREHOUSE
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://cdn-profiles.tunein.com/s20295/images/logoq.png" , DASDING 90.8 ALEMANHA
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-720p-3328.m3u8
 
@@ -727,6 +739,9 @@ https://edge14.vedge.infomaniak.com/livecast/ik:dbmtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Deluxe.Dance.by.Kontor.be" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/Qu7t15Y.png" , DELUXE DANCE
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+
+#EXTINF:-1 tvg-id="Deluxe.Music.cz" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="MÚSICAS",DELUXE MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://edm-tv.com/wp-content/uploads/2017/03/EDMTV.png" , EDM MAINSTAGE ESTÔNIA
 https://mbit1.worldcast.tv:9443/dancetelevisionseven/stream_0.m3u8
@@ -750,17 +765,29 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 # RESERVA https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="MÚSICAS",KRONEHIT
+https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX2eqak04TFXD0XhBMQEW1F1xS28-fYi1ZbhCiBEraPw&s=10" , M2O TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 
-#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/MTV_Classic_2011.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , MTV CLASSICOS
-https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+#EXTINF:-1 tvg-id="M6.MUSIC.be" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="MÚSICAS",M6 MUSIC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" group-title="MÚSICAS" tvg-logo="https://images.viaway.com/23961275_640.png" , MTV BIGGEST POP
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 
+#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/MTV_Classic_2011.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , MTV CLASSICOS
+https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+
+#EXTINF:-1 tvg-id="5d3609cd6a6c78d7672f2a81" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" group-title="MÚSICAS",MTV FLOW LATINO
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+
 #EXTINF:-1 tvg-id="66a01e07d2d50d0008100d6a" group-title="MÚSICAS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/MTV_Rocks_2013_logo.svg/1280px-MTV_Rocks_2013_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" , MTV ROCKS
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
+
+#EXTINF:-1 tvg-id="5d14fdb8ca91eedee1633117" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="MÚSICAS",MTV SPANKIN' NEW
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
 
 #EXTINF:-1 tvg-id="Musictop.ar" group-title="MÚSICAS" tvg-logo="https://televisao.tv/images/music-top.webp" , MUSICA TOP
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
@@ -789,8 +816,17 @@ https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Pop_UK_TV_Logo_%282015%29.svg/3840px-Pop_UK_TV_Logo_%282015%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" , POP UK
 https://eu1.servers10.com:8081/8126/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="MÚSICAS",POWER DANCE
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Q-music.be" group-title="MÚSICAS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Qmusic_logo.svg/1920px-Qmusic_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" , Q MUSIC BÉLGICA
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/videohls.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.Qello.Concerts.plex" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="MÚSICAS",QELLO CONCERTS
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.Qwest.TV.plex" tvg-logo="https://i.imgur.com/DjgNNHK.png" group-title="MÚSICAS",QWEST TV
+https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
 
 #EXTINF:-1 tvg-id="Retro.Music.cz" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/Retro_Music_TV_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , RETRO MUSIC TV REPUBLICA TCHECA
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
@@ -802,6 +838,9 @@ https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://hostux.pics/images/2026/09/11/17_radio_ritmo_80_tv695eff878745049b.png" , RITMO 80 TV
 https://tvd-rit80.fluid.stream/Ritmo80TV/livestream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="IT3000012PW" tvg-logo="https://i.imgur.com/9PNlbaq.png" group-title="MÚSICAS",RTL 102.5 BEST ITÁLIA
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/RTL_102.5_%28logo%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , RTL 102.5 CALIENTE ITÁLIA
 https://streamcdnc1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/chunklist_b2492000.m3u8
 
@@ -811,11 +850,35 @@ https://streamcdnc1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0F
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/RTL_Gold_2022.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , RTL GOLD MUSIC LUXEMBURGO
 https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Stingray.Alternative.ca2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY ALTERNATIVE
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CABD1200036YT" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="MÚSICAS",STINGRAY CLASSIC ROCK
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CABD1200030YP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY EASY LISTENING
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://www.pngfind.com/pngs/m/370-3705291_stingray-retro-logo-stingray-music-hd-png-download.png" , STINGRAY EVERYTHING 80S
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
 
 #EXTINF:-1 tvg-id="Stingray.Flashback.’70s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/jf5C9QF.png" , STINGRAY FLASHBACK 70S
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="Stingray.Hit.List.ca2" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="MÚSICAS",STINGRAY HIT LIST
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.Stingray.Hot.Country.plex" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="MÚSICAS",STINGRAY HOT COUNTRY
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CA47000052C" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY JUKEBOX OLDIES
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.Stingray.Karaoke.plex" tvg-logo="https://i.imgur.com/9TLTLS3.png" group-title="MÚSICAS",STINGRAY KARAOKE
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CABD1200027JL" tvg-logo="https://i.imgur.com/Os3kRRP.png" group-title="MÚSICAS",STINGRAY LATIN POP
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
 
 #EXTINF:-1 tvg-id="Stingray.Nothin’.but.’90s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/Tq3I0po.png" , STINGRAY NOTHIN' BUT 90S
 https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
@@ -823,8 +886,30 @@ https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="Stingray.Remember.the.’80s.ca2" group-title="MÚSICAS" tvg-logo="https://i.imgur.com/duwc8E8.png" , STINGRAY REMEMBER THE 80S
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
 
+#EXTINF:-1 tvg-id="CABD1200035WW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY ROMANCE LATINO
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="CABD1200031NL" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="MÚSICAS",STINGRAY SMOOTH JAZZ
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.Stingray.Soul.Storm.plex" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="MÚSICAS",STINGRAY SOUL STORM
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="GB300032DX" tvg-logo="https://i.imgur.com/j2q53JQ.png" group-title="MÚSICAS",THAT´S 70S
+https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
+
 #EXTINF:-1 tvg-id="UK:.That`s.80s.be" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvru0xQHLqmb-BUy4cHsHcicaGLEsGTTknTUHtoXwmOdzk_3qM" , THAT´S 80S UK
 https://lightning-now80s-rakuten.amagi.tv/playlist720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" group-title="MÚSICAS",TMF
+https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxbADOdF9AoDSLA2RG6cXcEh7xFkQOcsHcAIu-_6ZQlVROCBuL-hiz_tU&s=10" , TOTAL MUSIC 2000
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+# https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" , TOTAL MUSIC 80S
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://static.elektamedia.com/ch/tmc_dance.png" , TOTAL MUSIC DANCE
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
@@ -835,13 +920,6 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i1.sndcdn.com/avatars-85IcqWXW1bCJ27zb-nLJ5vQ-t1080x1080.jpg" , TOTAL MUSIC LIVE HD
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" , TOTAL MUSIC 80S
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxbADOdF9AoDSLA2RG6cXcEh7xFkQOcsHcAIu-_6ZQlVROCBuL-hiz_tU&s=10" , TOTAL MUSIC 2000
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-# https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="plex.tv.TRACE.Brazuca.plex" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm7Rc8Ij_fQrZeGfRH0mnHLaSIk2nEg1_h0pTpy5Ztjw&s=10" , TRACE BRASIL
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/ts-us-e2-n1/playlist/amg01131-tracetv-tracebrazuca-xiaomi/cb543e1e7b6c64889ed43d63d4ef49a0f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7357db80148b61299bce8c37683f03409a5e5afba358b1ebb25c41d968a2e34e55c67e42ef9f43c8821da6d1860fcd5e8523a4469b90a28ada43848ef30893768abeb4eb4307fba24bd1af7fa4db806035ee0942242d74966d17632c46eb744c49ecf78b9e68fa01c78a24fb007ddb52d0270c57fbf3998a621afaf60dc2ff86fee7ca387ec16dd1c4ad8fe93c30bc29c8a3e6e2437d8cfa1b428aa807d70f242299f1c715cb965bc6f66bb2bd671937d78205b5a9f2d2bffedd11dc12c3c9a2cc66025635504bc67cb28a61de1ed87a83c7076e091e13e3c90384cef276044f63cac052dd181ef9fc8e80d401728a431348e76ddc145439997a3c32b563a9da0f6d8f27188c7a68a80f7bd3148ecd469f90d2eb0234a2cd8713af1d889b3e92a752e73d461a68d5d52350424078aa9e45052276ce40a49e8ad67e0704e3e0debca7773d1432035d1c8181b623c86ea19c95b97735014bd151aa1fd8056f1f17c72a1b7c8b/133/1920x1080_4143876/index.m3u8
@@ -864,6 +942,12 @@ https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GB720.m3u8
 #EXTINF:-1 tvg-id="GBBC2100002HP" group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGFh66qY58Cv8rcObRWIm4DiBD3nm4YjVkNOd4AOJgZF48EEc9XTUpP5Ws&s=10" , VEVO 90S & 00s
 https://d1cj21il6keqa2.cloudfront.net/playlist960x540p.m3u8
 
+#EXTINF:-1 tvg-id="ESBC2100002LV" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="MÚSICAS",VEVO LATINO
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CABC52000180Z" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="MÚSICAS",VEVO POP
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+
 #EXTINF:-1 tvg-id="5d51ddf0369acdb278dfb05e" group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/33/1/vh1-love-hiphop-logo-png_seeklogo-330263.png" , VH1 LOVE & HIP HOP USA
 https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
 
@@ -873,96 +957,11 @@ https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEENUC0jvkvAqaooppKJTAZNF0dr8zYcDCAxkK2mQOU0L4R0JEJUhMqO3w&s=10" , VINTAGE MUSIC COSTA RICA
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
-#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/20/1/zoom-logo-png_seeklogo-201608.png" , ZOOM MUSIC
-https://stmv5.samcast.com.br/zoommusic/zoommusic/playlist.m3u8
-
-
-#EXTINF:-1 tvg-id="CA47000052C" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY JUKEBOX OLDIES
-https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200036YT" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="MÚSICAS",STINGRAY CLASSIC ROCK
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="Stingray.Alternative.ca2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY ALTERNATIVE
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="Stingray.Hit.List.ca2" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="MÚSICAS",STINGRAY HIT LIST
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200027JL" tvg-logo="https://i.imgur.com/Os3kRRP.png" group-title="MÚSICAS",STINGRAY LATIN POP
-https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200035WW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY ROMANCE LATINO
-https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200030YP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="MÚSICAS",STINGRAY EASY LISTENING
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200031NL" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="MÚSICAS",STINGRAY SMOOTH JAZZ
-https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Stingray.Soul.Storm.plex" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="MÚSICAS",STINGRAY SOUL STORM
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Stingray.Hot.Country.plex" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="MÚSICAS",STINGRAY HOT COUNTRY
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Stingray.Karaoke.plex" tvg-logo="https://i.imgur.com/9TLTLS3.png" group-title="MÚSICAS",STINGRAY KARAOKE
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-
 #EXTINF:-1 tvg-id="US3900009ZV" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" group-title="MÚSICAS",YO! MTV
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 
-#EXTINF:-1 tvg-id="5d14fdb8ca91eedee1633117" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="MÚSICAS",MTV SPANKIN' NEW
-https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
-
-#EXTINF:-1 tvg-id="5d3609cd6a6c78d7672f2a81" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" group-title="MÚSICAS",MTV FLOW LATINO
-https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
-
-#EXTINF:-1 tvg-id="CABC52000180Z" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="MÚSICAS",VEVO POP
-https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESBC2100002LV" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="MÚSICAS",VEVO LATINO
-https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GB300032DX" tvg-logo="https://i.imgur.com/j2q53JQ.png" group-title="MÚSICAS",THAT´S 70S
-https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
-
-#EXTINF:-1 tvg-id="M6.MUSIC.be" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="MÚSICAS",M6 MUSIC
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Deluxe.Music.cz" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="MÚSICAS",DELUXE MUSIC
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-
-#EXTINF:-1 tvg-id="IT3000012PW" tvg-logo="https://i.imgur.com/9PNlbaq.png" group-title="MÚSICAS",RTL 102.5 BEST ITÁLIA
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Qello.Concerts.plex" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="MÚSICAS",QELLO CONCERTS
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Qwest.TV.plex" tvg-logo="https://i.imgur.com/DjgNNHK.png" group-title="MÚSICAS",QWEST TV
-https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" group-title="MÚSICAS",TMF
-https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="MÚSICAS",DANCETV ALGORHYTHM
-https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
-
-#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="MÚSICAS",DANCETV HOUSE FLOOR
-https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
-
-#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="MÚSICAS",DANCETV DEEP HOUSE DISTRICT
-https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
-
-#EXTINF:-1 tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="MÚSICAS",DANCETV TECHNO WAREHOUSE
-https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="MÚSICAS",POWER DANCE
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="MÚSICAS",KRONEHIT
-https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://images.seeklogo.com/logo-png/20/1/zoom-logo-png_seeklogo-201608.png" , ZOOM MUSIC
+https://stmv5.samcast.com.br/zoommusic/zoommusic/playlist.m3u8
 
 ##############################################################################################################
 #-----------------------------------------------------NOTÍCIAS-----------------------------------------------#
