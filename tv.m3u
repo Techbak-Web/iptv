@@ -713,6 +713,15 @@ https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://pbr-str.srvsite.com/arquivos/9791/cabecalho-9791-20240508220208.png" , ARENA DJ
 https://stmv8.samcast.com.br/arenajs/arenajs/playlist.m3u8
 
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/TZ1unwF.png" , BARAZA TV DEEP HOUSE
+https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/TZ1unwF.png" , BARAZA TV GRÉCIA
+https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i2.paste.pics/ff3e1e1045a1968dcdbcda3824a94eb3.png" , DANCE FM CHILE
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDCTE97THEie-Q6kC3hqG6HMlGe3VjYbibHDVKUffq77eD5Qwy2kEZOOg&s=10" , DANCE HITS 80 RÚSSIA
 http://dancehits80.denvs.ru:8080/index.m3u8
 
@@ -745,6 +754,9 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://edm-tv.com/wp-content/uploads/2017/03/EDMTV.png" , EDM MAINSTAGE ESTÔNIA
 https://mbit1.worldcast.tv:9443/dancetelevisionseven/stream_0.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://i.imgur.com/AhkKr7Y.png" , FUN RADIO VISION BÉLGICA
+https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnmOqRk0ZI98kH9cn_uBUbMJCuzMBB8dFovTft4HRIf_G_ff3XNVDeIzz6&s=10" , HAPPY RADIO TV UCRÂNIA
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
@@ -803,6 +815,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 
 #EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQcbQ366puqhKRNV2aayzZq7IopRyBqmP8LpikUwCBsVE5a_5yYjpnNA&s=10" , OXYGEN MUSIC TV RÚSSIA
 https://oxygenmusic.hu:2443/hls/oxygenmusic_2200.m3u8
+
+#EXTINF:-1 group-title="MÚSICAS" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj" , PARTY MIX ROMÊNIA
+https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="PLAY TV" group-title="MÚSICAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" , PLAY TV
 https://isaocorp.cloudecast.com/playtv/tracks-v1/index.fmp4.m3u8
@@ -1018,6 +1033,9 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 ##############################################################################################################
 
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.1000hits80s.eu/wp-content/uploads/2017/10/cropped-1000Hits80s_300x300-180x180.jpg" , 1000 HITS 80S ESPANHA
+http://c2.auracast.net:8048/stream
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://101.ru/design/images/new/logo.svg" , 101 CLASSICS RÚSSIA
 https://srv01.gpmradio.ru/stream/pro/aac/64/283
 
@@ -1036,6 +1054,21 @@ https://stm35.srvstm.com:7920/;
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio151308_1593879965.jpg" , ADORO FLASHBACK
 https://server01.ouvir.radio.br:8018/stream?1771866095421
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.google.com/s2/favicons?domain=amnews.com.br&sz=128" , AM NEWS MANAUS
+https://stm17.painelcast.com:7442/stream
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://radio.barcelosnanet.com.br/logo-radio-192.png" , BARCELOS NA NET AM
+https://stream.barcelosnanet.com.br/listen/barcelos/radio.mp3
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.radiobateusaudade.com.br/favicon.png" , BATEU SAUDADE
+https://kauankubaski.stream.laut.fm/kauankubaski
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://beatsfm.com.br/assets/logos-radio/anos-70.png" , BEATS ANOS 70
+https://stm30.xcast.com.br:9880/stream
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" , CBN AMAZÔNIA MANAUS
+https://stream2.cbnamazonia.com.br/cbn-mao
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4IYjaeV2q9-_O0vfphiTVxc_MrhLOe80ezEokZIwi-z_3Ky7AgtpqKqyP&s=10" , CHÉRIE FM CLASSICS FRANÇA
 https://streaming.nrjaudio.fm/ouj389nxeb5p?origine=radiogarden&aw_0_1st.station=CHERIE-Classics
 
@@ -1048,6 +1081,12 @@ https://8157.brasilstream.com.br/stream
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/xl/radio24731_1782420436.jpg" , COMFORT CLUB SÃO PAULO
 https://server.dacsolution.com.br/shoutcast2/listen.mp3
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://radiowebcoopnews.com.br/wp-content/uploads/2024/10/icone-300x300.png" , COOPNEWS AMAZONAS
+https://painel.streamcasthost.com/listen/radio_web_coopnews/radio
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://dancewave.online/dw_logo.png" , DANCE WAVE HUNGRIA
+https://dancewave.online/dance.mp3
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://cdn-radiotime-logos.tunein.com/s129888d.png" , DANCEFLOOR 90S ITÁLIA
 http://streaming.radiodancefloor.it:443/
 
@@ -1057,14 +1096,35 @@ https://dfm-disc90.hostingradio.ru/disc9096.aacp
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.difusora24h.com/images/difusora-96-9.png" , DIFUSORA FM 96.9 MANAUS
 https://8016.brasilstream.com.br/stream
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://funky.radio/wp-content/uploads/2023/10/funky-radio-favicon-512-370x370.png" , DISCO FUNK BOOGIE 70S 80S EUA
+https://discofunk.streamingmedia.it/usa
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" , DISCO FUNK BR
+http://streaming12.hstbr.net:8084/live
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" , ENERGY 90S BULGÁRIA
+http://play.global.audio/energy-90s
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://eurodance90.fr/favicon.ico" , EURODANCE 90 FRANÇA
 https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://flashhits.com.br/app/icons/icon-512.png" , FLASH HITS
+https://radio.flashhits.com.br/mp3
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/130b3ff2-8182-45bf-b0f9-357874f3458b_1704286886.webp.90?type=medium&blocking=false&labels=1%3A1" , FLUXMUSIC ALEMANHA
 https://streams.fluxfm.de/80er/mp3-320/streams.fluxfm.de/
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://oetpai.fra1.digitaloceanspaces.com/new_images/onestop_60653111.png" , FUNK THE PLANET EUA
+https://streaming.live365.com/a01484
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://assets.heart.co.uk/2023/39/listen-to-heart-80s-1695809957-editorial-mid-form-0.png" , HEART 80S UK
 https://media-ssl.musicradio.com/Heart80s
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" , I LOVE ANOS 80
+https://shit-is-merda.stream.laut.fm/shit-is-merda
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg" , INTENSE DANCE HOLANDA
+https://secure.live-streams.nl/main
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio13654_1668607474.jpg" , JB FM 99.9
 https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
@@ -1072,11 +1132,17 @@ https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://cdn.radoxo.com/images/brazil/radio-web-jovem-brasil.webp?v=1790409602" , JOVEM BRASIL FM SALVADOR
 https://ssl.xcast.com.br:8468/stream/;
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" , JOVEM PAN FM MANAUS
+https://shout25.crossradio.com.br:18022/stream
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.locafm.com/assets/img/logos/logo-principal.svg" , LOCA 90S ESPANHA
 https://s02.fjperezdj.com:8000/live
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh_PTzb-jJHKQwFBAzRqsoqCGzMKDA0iVQvcf4lwGw5Aphy3rPO4A9K6s&s=10" , LOS40 CLASSIC ESPANHA
 https://23603.live.streamtheworld.com/LOS40_CLASSICAAC.aac
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://recursosweb.prisaradio.com/fotos/original/010002753887.png" , LOS40 DANCE ESPANHA
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://mm.aiircdn.com/452/5aa2957f64f85.jpg" , LOVE 80S LIVERPOOL
 https://stream.rcs.revma.com/f498pgutna3vv
@@ -1084,11 +1150,23 @@ https://stream.rcs.revma.com/f498pgutna3vv
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.lovefm.it/themes/default/assets/img_c/logo-love-new.png" , LOVE FM ITÁLIA
 https://ice02.fluidstream.net/lovefm.aac
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://lucianokikao.com.br/assets/img/icone-192.png" , LUCIANO KIKÃO AMAZONAS
+https://lucianokikao.com.br/radio/kikao.mp3
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://radio.mboxxradio.com/static/icons/production/original.png" , MAGIC BOXX
+https://radio.mboxxradio.com/listen/magic-boxx-radio/radio.mp3
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://radiometropolitanamanaus.com/wp-content/uploads/2023/01/logo-radio.png" , METROPOLITANA FM MANAUS
 https://painel.streamcasthost.com/listen/radio_metropolitana_manaus/radio
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/1/18/Logotipo_da_Mix_FM_Manaus.png/250px-Logotipo_da_Mix_FM_Manaus.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" , MIX FM MANAUS
 https://27323.live.streamtheworld.com/MIXFM_MANAUSAAC.aac
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj" , NACIONAL ALTO SOLIMÕES AM
+https://radionacionalaltosolimoes-stream.ebc.com.br/ebc/radionacionalaltosolimoes/playlist.m3u8
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://arquivos.cadena.com.br/uploads/station/vertical_logo/893717660/Manaus.png" , NORTE FM MANAUS
+https://radio.saopaulo01.com.br:10839/stream
 
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://assets.radioplayer.org/250/2503420/1600/1200/mtd495c2.png" , NOSTALGIE 70S-80S-90S FRANÇA
 https://streaming.nrjaudio.fm/oumrpo8fnozc?origine=radiogarden&aw_0_1st.station=NOSTALGIE-70-80-90
@@ -1105,6 +1183,9 @@ https://streaming.nrjaudio.fm/ouj3qxnxeb5p?origine=radiogarden&aw_0_1st.station=
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/289/nostalgie-generation-80.3917e040.jpg" , NOSTALGIE MIX 80 FRANÇA
 https://streaming.nrjaudio.fm/ouagk2w2dqao?origine=radiogarden&aw_0_1st.station=NOSTALGIE-MIX-80
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" , NOSTALGIE NEW YORK
+http://c32.radioboss.fm:8139/stream
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://pistadasantigas.com.br/public/30971-2026-04-07.png" , PISTA DAS ANTIGAS
 https://stm1.painelvox.xyz:7092/;
 
@@ -1114,11 +1195,23 @@ https://24273.live.streamtheworld.com/POSITIVIDADE_FM_ADP.aac
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="" , RÁDIO FLASHBACK FM
 http://hd.matutos.com.br:8008/;stream.mp3
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/android-icon-192x192.png" , RETRO RÁDIÓ HUNGRIA
+https://icast.connectmedia.hu/5001/live.mp3
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://img.radios.com.br/radio/lg/radio8_1626274312.png" , SAUDADE FM 99.7
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://cdn.voxapps.app/emissoras/radiosomgospel-rt261218164918.png" , SOM GOSPEL AMAZONAS
+https://radiosnet.site/stream/radiosomgospel
+
 #EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://totally80sradio.co.uk/wp-content/uploads/2020/06/T80sR-Logo-Transparent-770x511.png" , TOTALLY 80S UK
 https://listen.streamaudio.co/proxy/totally80s/.mp3
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://www.eb.mil.br/documents/20121/36350/favicon_logo/166a47a3-8e7a-869a-2b36-13682380ac8d" , VERDE OLIVA FM MANAUS
+https://ice.fabricahost.com.br/verdeolivama
+
+#EXTINF:-1 group-title="RÁDIOS" radio="true" tvg-logo="https://terrapreta.org.br/radioxibe/wp-content/uploads/sites/2/2025/06/cropped-cropped-Logo-Radio-Xibe-180x180.png" , XIBÉ AMAZONAS
+https://radio.terrapreta.org.br/listen/xibe/radio.mp3
 
 
 ##############################################################################################################
