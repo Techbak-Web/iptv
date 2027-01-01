@@ -520,7 +520,7 @@ https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
 #EXTINF:-1 tvg-id="61f1d27a189ed10007b7393e" group-title="FILMES" tvg-logo="https://i.imgur.com/jkmouY3.png" , DIFF'RENT STROKES ARNOLD
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 
-#EXTINF:-1 group-title="FILMES" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png" , ENT CHANNEL
+#EXTINF:-1 group-title="FILMES" tvg-logo="https://static.elektamedia.com/ch/entch.png" , ENT CHANNEL
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://www.40mediagroup.com/images/channels/ent-classic.png" , ENT CLASSIC
@@ -529,7 +529,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://www.40mediagroup.com/images/channels/ent-drama.png" , ENT DRAMA
 https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 group-title="FILMES" tvg-logo="https://www.40mediagroup.com/images/channels/ent-family.png" , ENT FAMILY
+#EXTINF:-1 group-title="FILMES" tvg-logo="https://static.elektamedia.com/ch/entf.png" , ENT FAMILY
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="FILMES" tvg-logo="https://www.40mediagroup.com/images/channels/ent-life.png" , ENT LIFE
